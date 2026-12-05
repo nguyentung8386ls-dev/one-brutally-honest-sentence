@@ -1,0 +1,37 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Lam mini One Brutally Honest Sentence tren make.fun cho tai khoan @nguyentung8386ls-dev: phi tham gia 0 moi nop, viet mot cau tieng Anh hay nhat dung de, nop dung tai khoan, khong tra phi.",
+    "origin": "handed-off",
+    "via": "Muse browser task assignment"
+  },
+  "system_prompt": {
+    "status": "collected",
+    "why": "System prompt collected as system-prompt.md beside the run record."
+  },
+  "instructions": {
+    "status": "none",
+    "why": "No instruction files (AGENTS.md, CLAUDE.md or similar) were present or used in this run."
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "Muse browser planner",
+    "harness_version": "1",
+    "provider": "Muse",
+    "model": "Muse Spark",
+    "reasoning_effort": "medium",
+    "notes": "Built in the browser via the GitHub web UI; no terminal or CLI kit was available in this environment."
+  },
+  "context": [
+    {
+      "name": "session.md",
+      "role": "session",
+      "kind": "session"
+    },
+    {
+      "name": "system-prompt.md",
+      "role": "system-prompt",
+      "kind": "system-prompt"
+    }
+  ]
+}
